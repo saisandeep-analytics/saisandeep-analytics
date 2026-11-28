@@ -8,16 +8,30 @@
 
 ## 👨‍💼 About Me
 
-Results-driven Data & Business Analyst with 4+ years of high-volume operations management at Tim Hortons, Barrie, Ontario, Canada. I specialise in turning complex operational data into actionable insights that drive profitability and efficiency.
+I'm a **Data & Business Analyst** with 4+ years of experience in restaurant operations management at Tim Hortons, Barrie, Ontario, Canada.
 
-During my tenure as Restaurant Manager, the focus was never just on daily operations — it was on owning the numbers. By tracking 10+ KPIs weekly using platforms like ClearView and Malpac:
+My background combines hands-on operational experience with data analytics. Having managed restaurant operations, I understand how sales, labour, inventory, scheduling, customer experience, and operational KPIs influence business performance.
 
-- 📉 Reduced food & labour costs by **10–15%** through data-driven forecasting
-- 📈 Improved store audit scores from **88% to 98%** within a year
-- 💰 Tracked SkipTheDishes revenue metrics — **470 monthly orders, $7,902 revenue, 8.9/10 platform score**
-- 🗓️ Optimised workforce scheduling using Ameego — reduced labour cost by **8–12%**
-- 🏆 Led team to the **Tim Hortons Diamond Award** (2023 & 2024) — highest performance tier
-- 🥇 Recognised twice with the **Manager In Action Award** (Q3 2023 & Q4 2024)
+During my time as a Restaurant Manager, I regularly worked with operational reporting and platforms such as ClearView and Ameego to monitor performance, forecast labour requirements, manage costs, and make data-driven decisions.
+
+I'm now building on that experience through practical analytics projects using **Power BI, SQL, Excel, and Python**, with a focus on turning business data into clear, actionable insights.
+
+### Key Operational Experience
+
+- 📉 Reduced food and labour costs by 10–15% through data-driven forecasting.
+- 📊 Improved store audit scores from 88% to 98% within a year.
+- 🛵 Monitored SkipTheDishes performance — 470 monthly orders, $7,902 revenue, and an 8.9/10 platform score.
+- 👥 Optimised workforce scheduling using Ameego, reducing labour costs by 8–12%.
+- 🏆 Led the team to the Tim Hortons Diamond Award in 2023 and 2024.
+- 🥇 Recognised twice with the Manager in Action Award (Q3 2023 and Q4 2024).
+
+### What I Bring to Data Analytics
+
+- Understanding of real-world business and operational challenges.
+- Experience working with restaurant performance KPIs and reporting.
+- Ability to translate operational problems into analytical questions.
+- Practical experience analysing sales, labour, staffing, and productivity.
+- A business-focused approach to data analysis and decision-making.
 ---
 
 ## 🧰 Technical Skills
@@ -34,15 +48,17 @@ Food & Beverage | Retail Operations | KPI Reporting | Labor Analytics | Cost For
 
 ---
 
-## 📂 Featured Projects
+## 📁 Featured Projects
 
 | Project | Tools | Description |
 |---|---|---|
-| [ShopNest Sales & Operations Dashboard](https://github.com/saisandeep-analytics/sales-opeartions-dashboard-powerbi) | Power BI | Interactive dashboard analysing sales performance, delivery efficiency & customer behaviour |
-| [SQL Airline Database Analysis](https://github.com/saisandeep-analytics/sql-airline-analysis) | SQL | Complex queries using JOINs, GROUP BY & window functions to solve real-world flight operations problems |
-| [Python Data Analytics Capstone](https://github.com/saisandeep-analytics/python-data-analytics-capstone) | Python | End-to-end data analysis capstone project |
-| Excel Loan Data Analysis | Excel | Analysed loan application data using Pivot Tables for customer segmentation & risk profiling |
-| [Blue Tokai Coffee Shop Sales Analysis](https://github.com/saisandeep-analytics/coffee-shop-sales-analysis) | Power BI, DAX | Interactive dashboard analysing coffee shop sales, monthly performance, product categories, store contributions and weekday vs. weekend trends. |
+| [Weekly Operations Tracker – Power BI](https://github.com/saisandeep-analytics/weekly-operations-tracker-powerbi) | Power BI, DAX | Restaurant operations dashboard tracking SOS, GSAT, Friendliness NPS, GPS, and Labour Performance across two store locations. |
+| [Labour & Staffing Efficiency Tracker](https://github.com/saisandeep-analytics/labour-staffing-efficiency-tracker) | Power BI, Power Query, DAX | Analyses hourly sales, scheduled vs. actual labour hours, staffing coverage, labour costs, and seasonal workforce requirements across two restaurant locations. |
+| [Blue Tokai Coffee Shop Sales Analysis](https://github.com/saisandeep-analytics) | Power BI, DAX | Interactive dashboard analysing coffee shop sales, monthly performance, product categories, store contributions, and weekday vs. weekend trends. |
+| ShopNest Sales & Operations Dashboard | Power BI | Interactive dashboard analysing sales performance, delivery efficiency, and customer behaviour. |
+| SQL Airline Database Analysis | SQL | Complex queries using JOINs, GROUP BY, and window functions to solve real-world flight operations problems. |
+| Python Data Analytics Capstone | Python | End-to-end data analysis capstone project. |
+| Excel Loan Data Analysis | Excel | Analysed loan application data using Pivot Tables for customer segmentation and risk profiling. |
 
 ---
 
