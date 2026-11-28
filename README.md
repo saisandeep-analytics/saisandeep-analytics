@@ -54,7 +54,7 @@ Food & Beverage | Retail Operations | KPI Reporting | Labor Analytics | Cost For
 |---|---|---|
 | [Weekly Operations Tracker – Power BI](https://github.com/saisandeep-analytics/weekly-operations-tracker-powerbi) | Power BI, DAX | Restaurant operations dashboard tracking SOS, GSAT, Friendliness NPS, GPS, and Labour Performance across two store locations. |
 | [Labour & Staffing Efficiency Tracker](https://github.com/saisandeep-analytics/labour-staffing-efficiency-tracker) | Power BI, Power Query, DAX | Analyses hourly sales, scheduled vs. actual labour hours, staffing coverage, labour costs, and seasonal workforce requirements across two restaurant locations. |
-| [Blue Tokai Coffee Shop Sales Analysis] (https://github.com/saisandeep-analytics/coffee-shop-sales-analysis) | Power BI, DAX | Interactive dashboard analysing coffee shop sales, monthly performance, product categories, store contributions, and weekday vs. weekend trends. |
+| | [Blue Tokai Coffee Shop Sales Analysis](https://github.com/saisandeep-analytics/coffee-shop-sales-analysis) | Power BI, DAX | Interactive dashboard analysing coffee shop sales, monthly performance, product categories, store contributions, and weekday vs. weekend trends. | 
 | ShopNest Sales & Operations Dashboard | Power BI | Interactive dashboard analysing sales performance, delivery efficiency, and customer behaviour. |
 | SQL Airline Database Analysis | SQL | Complex queries using JOINs, GROUP BY, and window functions to solve real-world flight operations problems. |
 | Python Data Analytics Capstone | Python | End-to-end data analysis capstone project. |
